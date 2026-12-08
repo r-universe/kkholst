@@ -1,0 +1,8 @@
+[
+  {
+    "package": "lava",
+    "url": "https://github.com/kkholst/lava",
+    "via": ["targeted"],
+    "from": "targeted"
+  }
+]
